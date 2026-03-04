@@ -1,0 +1,9 @@
+<div class="gallery">
+      @for (p of products; track p.id) {
+        <div class="card">
+          <h4>{{ p.name }}</h4>
+          <p>{{ p.price | currency }}</p>
+          <button (click)="add(p)">Add to Cart</button>
+        </div>
+      }
+    </div>
